@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HALCYON | Cliffside Residence</title>
+<meta name="claude:search" content="A cinematic luxury real-estate landing page for a fictional cliffside villa. Scrolling plays a photoreal film that builds the house from a floor plan, then walks through the living room, dining, master bedroom and bath before stepping out into the night. Labels point out each space, and the page ends with key facts and a viewing request form.">
+<meta name="description" content="A cliffside villa above the sea. Scroll to build it from the plan and walk through every room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader">
+  <div class="lw">HALCYON</div>
+  <div class="lbar"><b id="lfill"></b></div>
+  <div class="lpct" id="lpct">0%</div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">HALCYON</a>
+  <nav><a href="#" data-go="1">Living</a><a href="#" data-go="3">Suite</a><a href="#facts">Details</a></nav>
+  <a class="btn-line" href="#enquire">Private viewing</a>
+</header>
+
+<section id="film">
+  <div class="stage">
+    <canvas id="cv"></canvas>
+    <div class="scrim" id="scrim"></div>
+
+    <div class="copy dark center" data-c="0" data-a="-.2" data-b=".27">
+      <p class="eyebrow">Cliffside residence · Lot 07</p>
+      <h1>Drawn to become <em>real.</em></h1>
+      <p class="hint">Scroll to build the house</p>
+    </div>
+    <div class="copy dark center" data-c="0" data-a=".33" data-b=".6">
+      <p class="eyebrow">Structure</p>
+      <h2>Form takes <em>shape.</em></h2>
+    </div>
+    <div class="copy light left" data-c="0" data-a=".66" data-b="1.1">
+      <p class="eyebrow">HALCYON</p>
+      <h1>Live above<br><em>the sea.</em></h1>
+      <p>Four bedrooms, an 18 m infinity pool and a limestone cliff to yourself. Keep scrolling to walk inside.</p>
+    </div>
+    <div class="copy light left" data-c="1" data-a=".5" data-b="1.1">
+      <p class="eyebrow">Living room</p>
+      <h2>Golden hour,<br><em>every evening.</em></h2>
+      <p>A full wall of glass faces west, so the sun sets into the living room.</p>
+    </div>
+    <div class="copy light left" data-c="2" data-a=".5" data-b="1.1">
+      <p class="eyebrow">Dining &amp; kitchen</p>
+      <h2>Where evenings<br><em>gather.</em></h2>
+      <p>An oak table for eight, a stone island, and a staircase that seems to float.</p>
+    </div>
+    <div class="copy light left" data-c="3" data-a=".5" data-b="1.1">
+      <p class="eyebrow">Master suite</p>
+      <h2>Wake up to<br><em>the water.</em></h2>
+      <p>Walnut, linen and sea views, with a private bath beyond the door.</p>
+    </div>
+    <div class="copy light left" data-c="4" data-a=".5" data-b="1.1">
+      <p class="eyebrow">Ensuite</p>
+      <h2>A bath facing<br><em>the sun.</em></h2>
+      <p>A freestanding stone tub set in front of one window and the whole horizon.</p>
+    </div>
+    <div class="copy light left" data-c="5" data-a=".55" data-b="1.1">
+      <p class="eyebrow">Night</p>
+      <h2>Then the lights<br><em>come on.</em></h2>
+      <p>Warm rooms, a glowing pool and the moon over the sea.</p>
+    </div>
+
+    <div id="hs"></div>
+
+    <div class="rail" id="rail"></div>
+    <div class="buffering" id="buf">Loading the next room…</div>
+  </div>
+</section>
+
+<section id="facts" class="after">
+  <div class="wrap">
+    <p class="eyebrow">The details</p>
+    <h2>Quietly <em>exceptional.</em></h2>
+    <div class="specs">
+      <div><b>412 m²</b><span>Living space across two floors</span></div>
+      <div><b>4</b><span>Bedrooms, all en suite</span></div>
+      <div><b>18 m</b><span>Heated infinity pool</span></div>
+      <div><b>Net zero</b><span>Solar roof and home battery</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="enquire" class="after end">
+  <div class="wrap narrow">
+    <p class="eyebrow">Private viewing</p>
+    <h2>See it in <em>person.</em></h2>
+    <form id="enq" class="enq">
+      <input id="n" placeholder="Your name" aria-label="Your name">
+      <input id="e" type="email" placeholder="Email" aria-label="Email">
+      <button class="btn-fill" type="submit">Request a viewing</button>
+    </form>
+    <p class="note" id="note">Demo form. Nothing is sent.</p>
+  </div>
+</section>
+
+<footer>HALCYON · Concept showcase · Property and brand are fictional · Visuals generated with AI</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
